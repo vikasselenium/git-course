@@ -1,2 +1,6 @@
 get user data
-process the data
+process the datagit status
+
+
+create avatar for user
+adding new feture
